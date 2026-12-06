@@ -152,7 +152,8 @@ internal static class Program
             var local = TimeZoneInfo.ConvertTimeFromUtc(candidateUtc, timeZone);
             if (expression.IsMatch(local))
             {
-                Console.WriteLine(local.ToString("yyyy-MM-ddTHH:mm:sszzz", CultureInfo.InvariantCulture));
+                var offset = timeZone.GetUtcOffset(candidateUtc);
+                Console.WriteLine(new DateTimeOffset(local, offset).ToString("yyyy-MM-ddTHH:mm:sszzz", CultureInfo.InvariantCulture));
                 found++;
             }
 

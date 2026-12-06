@@ -4,7 +4,7 @@ using Xunit;
 
 public class CronExpressionTests
 {
-    private static readonly DateTime Utc = DateTimeKind.Utc;
+    private static readonly DateTimeKind Utc = DateTimeKind.Utc;
 
     [Fact]
     public void Parse_AcceptsFiveFields()

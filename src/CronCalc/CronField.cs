@@ -122,7 +122,7 @@ public sealed class CronField
         CronFieldKind.Hour => (0, 23),
         CronFieldKind.DayOfMonth => (1, 31),
         CronFieldKind.Month => (1, 12),
-        CronFieldKind.DayOfWeek => (0, 6),
+        CronFieldKind.DayOfWeek => (0, 7),
         _ => throw new ArgumentOutOfRangeException(nameof(kind))
     };
 
